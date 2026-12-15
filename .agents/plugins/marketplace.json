@@ -9,7 +9,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-toolkit.git",
-        "ref": "main"
+        "ref": "2.69.0"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -22,7 +22,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-platform-swift.git",
-        "ref": "main"
+        "ref": "1.45.2"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -35,7 +35,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-platform-kotlin.git",
-        "ref": "main"
+        "ref": "1.33.2"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -48,7 +48,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-driver-mobile.git",
-        "ref": "main"
+        "ref": "1.4.1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -61,7 +61,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-driver-agent-device.git",
-        "ref": "main"
+        "ref": "1.4.0"
       },
       "policy": {
         "installation": "AVAILABLE",
