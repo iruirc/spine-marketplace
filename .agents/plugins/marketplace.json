@@ -9,7 +9,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-toolkit.git",
-        "ref": "2.75.0"
+        "ref": "2.76.0"
       },
       "policy": {
         "installation": "AVAILABLE",
