@@ -1,52 +1,52 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "spine",
-  "version": "2.97.0",
+  "version": "2.98.0",
   "description": "spine-toolkit, the platform plugins that teach it a stack, and the drivers that drive a running app",
   "owner": { "name": "Dmitry Nuzhin" },
   "plugins": [
     {
       "name": "spine-toolkit",
       "description": "Task lifecycle orchestrator: stages, artifacts, dispatch, Tasks/, telemetry, i18n",
-      "version": "2.77.0",
+      "version": "2.78.0",
       "author": { "name": "Dmitry Nuzhin" },
-      "source": { "source": "github", "repo": "iruirc/spine-toolkit", "ref": "2.77.0" },
+      "source": { "source": "github", "repo": "iruirc/spine-toolkit", "ref": "2.78.0" },
       "category": "development",
       "keywords": ["orchestrator", "workflow", "task-management"]
     },
     {
       "name": "spine-platform-swift",
       "description": "Swift/Apple knowledge and agents for spine-toolkit",
-      "version": "1.46.0",
+      "version": "1.47.0",
       "author": { "name": "Dmitry Nuzhin" },
-      "source": { "source": "github", "repo": "iruirc/spine-platform-swift", "ref": "1.46.0" },
+      "source": { "source": "github", "repo": "iruirc/spine-platform-swift", "ref": "1.47.0" },
       "category": "development",
       "keywords": ["swift", "ios", "macos", "spm", "swiftui", "uikit"]
     },
     {
       "name": "spine-platform-kotlin",
       "description": "Kotlin knowledge and agents for spine-toolkit — Android, Compose Desktop, JVM servers, KMP",
-      "version": "1.35.0",
+      "version": "1.36.0",
       "author": { "name": "Dmitry Nuzhin" },
-      "source": { "source": "github", "repo": "iruirc/spine-platform-kotlin", "ref": "1.35.0" },
+      "source": { "source": "github", "repo": "iruirc/spine-platform-kotlin", "ref": "1.36.0" },
       "category": "development",
       "keywords": ["kotlin", "android", "compose", "kmp", "ktor", "spring-boot", "gradle"]
     },
     {
       "name": "spine-driver-mobile",
       "description": "Driver adapter for spine-toolkit — declares what the mcp-devices MCP server drives, per surface",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "author": { "name": "Dmitry Nuzhin" },
-      "source": { "source": "github", "repo": "iruirc/spine-driver-mobile", "ref": "1.4.1" },
+      "source": { "source": "github", "repo": "iruirc/spine-driver-mobile", "ref": "1.5.0" },
       "category": "development",
       "keywords": ["driver", "mcp", "simulator", "emulator", "ios", "android", "validation"]
     },
     {
       "name": "spine-driver-agent-device",
       "description": "Driver adapter for spine-toolkit — declares what the callstack/agent-device MCP server drives, per surface",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": { "name": "Dmitry Nuzhin" },
-      "source": { "source": "github", "repo": "iruirc/spine-driver-agent-device", "ref": "1.5.0" },
+      "source": { "source": "github", "repo": "iruirc/spine-driver-agent-device", "ref": "1.6.0" },
       "category": "development",
       "keywords": ["driver", "mcp", "simulator", "emulator", "ios", "android", "validation"]
     }
