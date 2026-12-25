@@ -9,7 +9,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-toolkit.git",
-        "ref": "2.81.0"
+        "ref": "2.82.0"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -22,7 +22,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-platform-swift.git",
-        "ref": "1.48.0"
+        "ref": "1.49.0"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -35,7 +35,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/iruirc/spine-platform-kotlin.git",
-        "ref": "1.37.0"
+        "ref": "1.38.0"
       },
       "policy": {
         "installation": "AVAILABLE",
