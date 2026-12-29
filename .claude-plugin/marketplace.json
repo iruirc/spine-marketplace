@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "spine",
-  "version": "2.103.0",
+  "version": "2.103.1",
   "description": "spine-toolkit, the platform plugins that teach it a stack, and the drivers that drive a running app",
   "owner": { "name": "Dmitry Nuzhin" },
   "plugins": [
@@ -26,9 +26,9 @@
     {
       "name": "spine-platform-kotlin",
       "description": "Kotlin knowledge and agents for spine-toolkit — Android, Compose Desktop, JVM servers, KMP",
-      "version": "1.38.0",
+      "version": "1.38.1",
       "author": { "name": "Dmitry Nuzhin" },
-      "source": { "source": "github", "repo": "iruirc/spine-platform-kotlin", "ref": "1.38.0" },
+      "source": { "source": "github", "repo": "iruirc/spine-platform-kotlin", "ref": "1.38.1" },
       "category": "development",
       "keywords": ["kotlin", "android", "compose", "kmp", "ktor", "spring-boot", "gradle"]
     },
